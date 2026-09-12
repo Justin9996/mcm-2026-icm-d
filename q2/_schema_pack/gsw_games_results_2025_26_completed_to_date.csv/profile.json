@@ -1,0 +1,70 @@
+﻿{
+    "rel_path":  "gsw_games_results_2025_26_completed_to_date.csv",
+    "bytes":  4017,
+    "delimiter":  ",",
+    "n_cols":  12,
+    "columns":  [
+                    "season",
+                    "date",
+                    "home_away",
+                    "opponent_abbr",
+                    "result",
+                    "team_pts",
+                    "opp_pts",
+                    "start_time_et",
+                    "status",
+                    "stage",
+                    "score_diff",
+                    "win"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "date",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "home_away",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "opponent_abbr",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "result",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_pts",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "opp_pts",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "start_time_et",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "status",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "stage",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "score_diff",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "win",
+                         "inferred":  "number"
+                     }
+                 ]
+}

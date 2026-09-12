@@ -1,0 +1,1 @@
+﻿season,total_revenue_usd_m,operating_income_usd_m,sponsorship_revenue_usd_m,source

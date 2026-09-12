@@ -1,0 +1,23 @@
+{
+  "season": "2024-25",
+  "team": {
+    "team_id": 1610612744,
+    "abbr": "GSW",
+    "name": "Golden State Warriors"
+  },
+  "season_type": "Regular Season",
+  "run_time_utc": "2026-01-30T04:40:26.334434Z",
+  "sources": {
+    "schedule": "https://data.nba.com/data/10s/v2015/json/mobile_teams/nba/2024/league/00_full_schedule.json",
+    "boxscore": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_{gameId}.json",
+    "playbyplay": "https://cdn.nba.com/static/json/liveData/playbyplay/playbyplay_{gameId}.json",
+    "injury_reports_base": "https://ak-static.cms.nba.com/referee/injury/",
+    "tickets": "https://api.seatgeek.com/2/events (needs SEATGEEK_CLIENT_ID)",
+    "salaries": "https://www.spotrac.com/nba/golden-state-warriors/cap/"
+  },
+  "notes": [
+    "Boxscore/PBP endpoints are best-effort; some games may be unavailable or missing fields.",
+    "Official injury report PDF naming/timestamps vary; script tries common suffixes and may miss some historical dates.",
+    "Spotrac HTML structure can change; salary scrape is best-effort."
+  ]
+}

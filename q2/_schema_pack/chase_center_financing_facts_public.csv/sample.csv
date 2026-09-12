@@ -1,0 +1,3 @@
+﻿"item","value","unit","modeling_use","source"
+"PSL_membership_refund_term","30","years","Treat as long-term interest-free financing principal; interest expense ~0 (explicit)","ESPN describes refund after 30 years; acts like interest-free loan"
+"private_financing_narrative","1","flag","Arena financing not via public subsidy; use as constraint on 'public debt' assumptions","Multiple reports describe privately financed / no public subsidies"

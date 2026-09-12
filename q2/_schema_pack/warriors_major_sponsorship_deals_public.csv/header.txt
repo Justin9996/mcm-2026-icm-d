@@ -1,0 +1,1 @@
+﻿category,partner,announced_date,reported_or_estimated_value,unit,notes,source

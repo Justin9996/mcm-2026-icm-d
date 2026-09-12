@@ -1,0 +1,1 @@
+﻿Player (15 of 15 + 3 of 3 TW ),Pos,Age,Type,Cap Hit,Cap Hit Pct League Cap,Base Salary,Incentives Likely,Incentives Unlikely,Trade Bonus Proration,Guaranteed

@@ -1,0 +1,165 @@
+﻿{
+    "rel_path":  "gsw_players.csv",
+    "bytes":  5707,
+    "delimiter":  ",",
+    "n_cols":  31,
+    "columns":  [
+                    "team_name",
+                    "team_rank",
+                    "total_followers",
+                    "average_followers",
+                    "players_count",
+                    "source_team_url",
+                    "roster_team_rank_in_team",
+                    "roster_nba_rank_on_team_page",
+                    "roster_player_name",
+                    "roster_followers_on_team_page",
+                    "roster_position_on_team_page",
+                    "roster_height_on_team_page",
+                    "roster_weight_on_team_page",
+                    "roster_player_url",
+                    "page_player_name",
+                    "page_team_name",
+                    "page_position",
+                    "page_followers",
+                    "page_nba_rank",
+                    "page_top_percentile",
+                    "page_height",
+                    "page_weight",
+                    "page_birthplace",
+                    "page_country",
+                    "page_growth_48h_pct",
+                    "page_growth_48h_abs",
+                    "page_growth_7d_pct",
+                    "page_growth_7d_abs",
+                    "page_milestone_target",
+                    "page_milestone_progress_pct",
+                    "page_milestone_remaining"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "team_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_rank",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "total_followers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "average_followers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "players_count",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "source_team_url",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "roster_team_rank_in_team",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "roster_nba_rank_on_team_page",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "roster_player_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "roster_followers_on_team_page",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "roster_position_on_team_page",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "roster_height_on_team_page",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "roster_weight_on_team_page",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "roster_player_url",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "page_player_name",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "page_team_name",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "page_position",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "page_followers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_nba_rank",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_top_percentile",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_height",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "page_weight",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "page_birthplace",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "page_country",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "page_growth_48h_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_growth_48h_abs",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_growth_7d_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_growth_7d_abs",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_milestone_target",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "page_milestone_progress_pct",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "page_milestone_remaining",
+                         "inferred":  "number"
+                     }
+                 ]
+}

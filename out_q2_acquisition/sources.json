@@ -1,0 +1,138 @@
+{
+  "nbacaptracker_gsw.source": {
+    "source_url": "https://www.nbacaptracker.com/teams/golden-state-warriors",
+    "fetched_at_utc": "2026-01-30T11:53:17.892997+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "nbacaptracker_gsw_table1.csv": {
+    "source_url": "https://www.nbacaptracker.com/teams/golden-state-warriors",
+    "fetched_at_utc": "2026-01-30T11:53:17.892997+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "nbacaptracker_gsw_table2.csv": {
+    "source_url": "https://www.nbacaptracker.com/teams/golden-state-warriors",
+    "fetched_at_utc": "2026-01-30T11:53:17.892997+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "nbacaptracker_gsw_table3.csv": {
+    "source_url": "https://www.nbacaptracker.com/teams/golden-state-warriors",
+    "fetched_at_utc": "2026-01-30T11:53:17.892997+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "nbacaptracker_gsw_table4.csv": {
+    "source_url": "https://www.nbacaptracker.com/teams/golden-state-warriors",
+    "fetched_at_utc": "2026-01-30T11:53:17.892997+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "spotrac_gsw_cap.source": {
+    "source_url": "https://www.spotrac.com/nba/golden-state-warriors/cap",
+    "fetched_at_utc": "2026-01-30T11:53:24.799247+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "spotrac_free_agents_2026_ufa.source": {
+    "source_url": "https://www.spotrac.com/nba/free-agents/_/year/2026/type/ufa",
+    "fetched_at_utc": "2026-01-30T11:53:26.120862+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "spotrac_free_agents_2026_rfa.source": {
+    "source_url": "https://www.spotrac.com/nba/free-agents/_/year/2026/type/rfa",
+    "fetched_at_utc": "2026-01-30T11:53:27.076556+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "bref_advanced_2023-24.source": {
+    "source_url": "https://www.basketball-reference.com/leagues/NBA_2024_advanced.html",
+    "fetched_at_utc": "2026-01-30T11:53:32.648145+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "bref_advanced_2024-25.source": {
+    "source_url": "https://www.basketball-reference.com/leagues/NBA_2025_advanced.html",
+    "fetched_at_utc": "2026-01-30T11:53:33.180413+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "bref_advanced_2025-26.source": {
+    "source_url": "https://www.basketball-reference.com/leagues/NBA_2026_advanced.html",
+    "fetched_at_utc": "2026-01-30T11:53:33.628562+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "bref_contracts_gsw.source": {
+    "source_url": "https://www.basketball-reference.com/contracts/GSW.html",
+    "fetched_at_utc": "2026-01-30T11:53:33.896382+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "bref_contracts_gsw.csv": {
+    "source_url": "https://www.basketball-reference.com/contracts/GSW.html",
+    "fetched_at_utc": "2026-01-30T11:53:33.896382+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": null
+  },
+  "future_picks_realgm.source": {
+    "source_url": "https://basketball.realgm.com/nba/teams/Golden-State-Warriors/9/draft-picks",
+    "fetched_at_utc": "2026-01-30T11:55:01.785378+00:00",
+    "status": "failed",
+    "http_status": 403,
+    "error": "403 Client Error: Forbidden for url: https://basketball.realgm.com/nba/teams/Golden-State-Warriors/9/draft-picks",
+    "note": null
+  },
+  "future_draft_picks_fanspo.source": {
+    "source_url": "https://fanspo.com/nba/teams/golden-state-warriors/10/draft-picks",
+    "fetched_at_utc": "2026-01-30T11:55:08.768585+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "future_draft_picks_spotrac_league.source": {
+    "source_url": "https://www.spotrac.com/nba/draft/future",
+    "fetched_at_utc": "2026-01-30T11:55:15.699620+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "note": "page looks like an anti-bot / blocked response (saved raw html)"
+  },
+  "future_draft_picks_pst_warriors.source": {
+    "source_url": "https://www.prosportstransactions.com/basketball/DraftTrades/Future/Warriors.htm",
+    "fetched_at_utc": "2026-01-30T11:56:46.442995+00:00",
+    "status": "failed",
+    "http_status": 403,
+    "error": "403 Client Error: Forbidden for url: https://www.prosportstransactions.com/basketball/DraftTrades/Future/Warriors.htm",
+    "note": null
+  }
+}

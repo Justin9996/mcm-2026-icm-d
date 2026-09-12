@@ -1,0 +1,35 @@
+﻿{
+    "rel_path":  "gsw_gains_drops.csv",
+    "bytes":  10366,
+    "delimiter":  ",",
+    "n_cols":  5,
+    "columns":  [
+                    "player_name",
+                    "player_url",
+                    "event_kind",
+                    "delta_followers",
+                    "date"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "player_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "player_url",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "event_kind",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "delta_followers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "date",
+                         "inferred":  "datetime"
+                     }
+                 ]
+}

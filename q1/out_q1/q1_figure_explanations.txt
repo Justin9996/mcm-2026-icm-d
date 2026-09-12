@@ -1,0 +1,5 @@
+Figure explanations:
+1) fig_q1_attendance_home.png: Actual home-game attendance over time, with Chase Center capacity line.
+2) fig_q1_win_probability.png: Predicted win probability vs actual win outcome (0/1) for home games.
+3) fig_q1_demand_fit_scatter.png: Demand model fit (actual log attendance vs predicted log attendance).
+4) fig_q1_pricing_policy.png: Expected ticket revenue under the recommended tier + the tier multiplier over time.

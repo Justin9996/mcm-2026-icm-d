@@ -1,0 +1,1 @@
+﻿season,team_tricode,team_id,game_id,game_time_utc,game_status,game_status_text,home_team_id,home_tricode,away_team_id,away_tricode,home_score,away_score,is_home,gsw_score,opp_score,gsw_win,attendance,sellout,arena_name,arena_city,arena_state,arena_country,officials_count

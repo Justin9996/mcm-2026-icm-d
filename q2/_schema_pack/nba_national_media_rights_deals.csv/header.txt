@@ -1,0 +1,1 @@
+﻿deal_id,partners,reported_total_value_usd,start_season,end_season,years,avg_value_per_year_usd,avg_value_per_team_per_year_usd_equal_split_est,source_note

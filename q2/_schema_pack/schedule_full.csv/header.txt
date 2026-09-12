@@ -1,0 +1,1 @@
+﻿season,game_id,game_type,game_date,game_status_text,arena_name,arena_city,arena_state,gdtutc,utctm,visitor_team_id,visitor_tricode,visitor_team_name,visitor_team_city,visitor_score,home_team_id,home_tricode,home_team_name,home_team_city,home_score

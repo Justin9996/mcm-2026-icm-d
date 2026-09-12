@@ -1,0 +1,20 @@
+{
+  "n_home_games": 135,
+  "target": "log1p(demand)",
+  "test_size": 27,
+  "MAE_demand": 0.0,
+  "MAPE_demand": 0.0,
+  "R2_log": 1.0,
+  "num_features": [
+    "rest_days",
+    "is_weekend",
+    "win_pct_5",
+    "pdiff_5",
+    "star_pts_5",
+    "star_min_5",
+    "injury_reports_7d"
+  ],
+  "cat_features": [
+    "opponent"
+  ]
+}

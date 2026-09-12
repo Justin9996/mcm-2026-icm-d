@@ -1,0 +1,110 @@
+﻿{
+    "rel_path":  "2024-25\\schedule_full.csv",
+    "bytes":  235977,
+    "delimiter":  ",",
+    "n_cols":  20,
+    "columns":  [
+                    "season",
+                    "game_id",
+                    "game_type",
+                    "game_date",
+                    "game_status_text",
+                    "arena_name",
+                    "arena_city",
+                    "arena_state",
+                    "gdtutc",
+                    "utctm",
+                    "visitor_team_id",
+                    "visitor_tricode",
+                    "visitor_team_name",
+                    "visitor_team_city",
+                    "visitor_score",
+                    "home_team_id",
+                    "home_tricode",
+                    "home_team_name",
+                    "home_team_city",
+                    "home_score"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_type",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "game_date",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "game_status_text",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_state",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "gdtutc",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "utctm",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "visitor_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "visitor_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "visitor_team_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "visitor_team_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "visitor_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "home_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "home_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_team_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_team_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_score",
+                         "inferred":  "number"
+                     }
+                 ]
+}

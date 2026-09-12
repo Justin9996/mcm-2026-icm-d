@@ -1,0 +1,45 @@
+﻿{
+    "rel_path":  "warriors_major_sponsorship_deals_public.csv",
+    "bytes":  564,
+    "delimiter":  ",",
+    "n_cols":  7,
+    "columns":  [
+                    "category",
+                    "partner",
+                    "announced_date",
+                    "reported_or_estimated_value",
+                    "unit",
+                    "notes",
+                    "source"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "category",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "partner",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "announced_date",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "reported_or_estimated_value",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "unit",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "notes",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "source",
+                         "inferred":  "string"
+                     }
+                 ]
+}

@@ -1,0 +1,45 @@
+﻿{
+    "rel_path":  "2025-26\\officials.csv",
+    "bytes":  7441,
+    "delimiter":  ",",
+    "n_cols":  7,
+    "columns":  [
+                    "game_id",
+                    "official_id",
+                    "name",
+                    "first_name",
+                    "last_name",
+                    "jersey_num",
+                    "assignment"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "official_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "first_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "last_name",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "jersey_num",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "assignment",
+                         "inferred":  "string"
+                     }
+                 ]
+}

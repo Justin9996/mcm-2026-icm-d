@@ -1,0 +1,45 @@
+﻿{
+    "rel_path":  "nbacaptracker_gsw_table2.csv",
+    "bytes":  335,
+    "delimiter":  ",",
+    "n_cols":  7,
+    "columns":  [
+                    "Player",
+                    "2025-26",
+                    "2026-27",
+                    "2027-28",
+                    "2028-29",
+                    "2029-30",
+                    "source_url"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Player",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2025-26",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2026-27",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "2027-28",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "2028-29",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "2029-30",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "source_url",
+                         "inferred":  "string"
+                     }
+                 ]
+}

@@ -1,0 +1,77 @@
+﻿Transaction_Type,TRANSACTION_DATE,TRANSACTION_DESCRIPTION,TEAM_ID,TEAM_SLUG,PLAYER_ID,PLAYER_SLUG,Additional_Sort,GroupSort
+Signing,2025-12-08,Golden State Warriors signed forward Malevy Leons to a Two-Way Contract.,1610612744.0,warriors,1642502.0,malevy-leons,0.0,Signing 1141966
+Waive,2025-12-08,Golden State Warriors waived forward Alex Toohey.,1610612744.0,warriors,1642893.0,alex-toohey,0.0,Waive 1141967
+Signing,2025-12-02,Golden State Warriors signed guard LJ Cryer to a Two-Way Contract.,1610612744.0,warriors,1643018.0,lj-cryer,0.0,Signing 1141553
+Signing,2025-12-01,Golden State Warriors signed guard Seth Curry to a Rest-of-Season Contract.,1610612744.0,warriors,203552.0,seth-curry,0.0,Signing 1141530
+Waive,2025-12-01,Golden State Warriors waived forward Jackson Rowe.,1610612744.0,warriors,1642050.0,jackson-rowe,0.0,Waive 1141539
+Waive,2025-10-18,Golden State Warriors waived guard Seth Curry.,1610612744.0,warriors,203552.0,seth-curry,0.0,Waive 1138117
+Waive,2025-10-18,Golden State Warriors waived guard LJ Cryer.,1610612744.0,warriors,1643018.0,lj-cryer,0.0,Waive 1138118
+Waive,2025-10-15,Golden State Warriors waived center Marques Bolden.,1610612744.0,warriors,1629716.0,marques-bolden,0.0,Waive 1137741
+Waive,2025-10-15,Golden State Warriors waived guard Taevion Kinsey.,1610612744.0,warriors,1641795.0,taevion-kinsey,0.0,Waive 1137742
+Signing,2025-10-01,Golden State Warriors signed center Al Horford to a Contract.,1610612744.0,warriors,201143.0,al-horford,0.0,Signing 1136977
+Signing,2025-10-01,Golden State Warriors signed guard De'Anthony Melton to a Contract.,1610612744.0,warriors,1629001.0,de'anthony-melton,0.0,Signing 1136978
+Signing,2025-09-30,Golden State Warriors re-signed forward Jonathan Kuminga to a Contract.,1610612744.0,warriors,1630228.0,jonathan-kuminga,0.0,Signing 1136974
+Signing,2025-09-29,Golden State Warriors re-signed guard Gary Payton II to a Contract.,1610612744.0,warriors,1627780.0,gary-payton-ii,0.0,Signing 1136915
+Signing,2025-09-29,Golden State Warriors signed guard Will Richard to a Contract.,1610612744.0,warriors,1642954.0,will-richard,0.0,Signing 1136917
+Signing,2025-09-29,Golden State Warriors signed forward Alex Toohey to a Two-Way Contract.,1610612744.0,warriors,1642893.0,alex-toohey,0.0,Signing 1136928
+Signing,2025-09-29,Golden State Warriors re-signed guard Pat Spencer to a Two-Way Contract.,1610612744.0,warriors,1630311.0,pat-spencer,0.0,Signing 1136930
+Waive,2025-09-29,Golden State Warriors waived center Jacksen Moni.,1610612744.0,warriors,1642946.0,jacksen-moni,0.0,Waive 1136969
+Waive,2025-09-29,Golden State Warriors waived guard Chance McMillian.,1610612744.0,warriors,1642943.0,chance-mcmillian,0.0,Waive 1136970
+Waive,2025-09-29,Golden State Warriors waived forward Ja'Vier Francis.,1610612744.0,warriors,1643025.0,ja'vier-francis,0.0,Waive 1136971
+ContractConverted,2025-04-13,Golden State Warriors converted the contract of forward Braxton Key to an NBA Contract.,1610612744.0,warriors,1630296.0,braxton-key,0.0,ContractConverted 1132208
+Signing,2025-03-23,Golden State Warriors signed forward Kevin Knox II to a Rest-of-Season Contract.,1610612744.0,warriors,1628995.0,kevin-knox-ii,0.0,Signing 1131425
+ContractConverted,2025-03-04,Golden State Warriors converted the contract of guard Pat Spencer to an NBA Contract.,1610612744.0,warriors,1630311.0,pat-spencer,0.0,ContractConverted 1130673
+Signing,2025-03-04,Golden State Warriors signed forward Braxton Key to a Two-Way Contract.,1610612744.0,warriors,1630296.0,braxton-key,0.0,Signing 1130686
+Signing,2025-03-01,Golden State Warriors signed forward Kevin Knox II to a 10-Day Contract.,1610612744.0,warriors,1628995.0,kevin-knox-ii,0.0,Signing 1130373
+Signing,2025-02-24,Golden State Warriors signed guard Taran Armstrong to a Two-Way Contract.,1610612744.0,warriors,1642379.0,taran-armstrong,0.0,Signing 1130141
+Signing,2025-02-19,Golden State Warriors signed forward Kevin Knox II to a 10-Day Contract.,1610612744.0,warriors,1628995.0,kevin-knox-ii,0.0,Signing 1129794
+Signing,2025-02-19,Golden State Warriors signed guard Yuri Collins to a 10-Day Contract.,1610612744.0,warriors,1641879.0,yuri-collins,0.0,Signing 1129795
+Signing,2025-02-07,Golden State Warriors re-signed center Quinten Post to a Rest-of-Season Contract.,1610612744.0,warriors,1642366.0,quinten-post,0.0,Signing 1129078
+Trade,2025-02-06,Golden State Warriors received forward Jimmy Butler III from Miami Heat.,1610612744.0,warriors,202710.0,jimmy-butler-iii,1610612748.0,Trade 2024031
+Signing,2025-01-28,Golden State Warriors signed forward Jackson Rowe to a Two-Way Contract.,1610612744.0,warriors,1642050.0,jackson-rowe,0.0,Signing 1128265
+Trade,2024-12-15,Golden State Warriors received guard Dennis Schroder from Brooklyn Nets.,1610612744.0,warriors,203471.0,dennis-schroder,1610612751.0,Trade 2024017
+Trade,2024-12-15,Golden State Warriors received draft consideration from Brooklyn Nets.,1610612744.0,warriors,0.0,,1610612751.0,Trade 2024017
+Signing,2024-10-21,Golden State Warriors re-signed guard Moses Moody to a Rookie Scale Extension.,1610612744.0,warriors,1630541.0,moses-moody,0.0,Signing 1122459
+Waive,2024-10-19,Golden State Warriors waived forward Blake Hinson.,1610612744.0,warriors,1642396.0,blake-hinson,0.0,Waive 1122296
+Waive,2024-10-19,Golden State Warriors waived forward Jackson Rowe.,1610612744.0,warriors,1642050.0,jackson-rowe,0.0,Waive 1122297
+Waive,2024-10-19,Golden State Warriors waived forward Kevin Knox II.,1610612744.0,warriors,1628995.0,kevin-knox-ii,0.0,Waive 1122298
+Signing,2024-09-26,Golden State Warriors re-signed center Quinten Post to a Two-Way Contract.,1610612744.0,warriors,1642366.0,quinten-post,0.0,Signing 1120932
+Waive,2024-09-24,Golden State Warriors waived guard Daeqwon Plowden.,1610612744.0,warriors,1631342.0,daeqwon-plowden,0.0,Waive 1120892
+Waive,2024-09-21,Golden State Warriors waived forward Donta Scott.,1610612744.0,warriors,1642429.0,donta-scott,0.0,Waive 1120838
+Waive,2024-09-20,Golden State Warriors waived guard Yuri Collins.,1610612744.0,warriors,1641879.0,yuri-collins,0.0,Waive 1120832
+Waive,2024-09-20,Golden State Warriors waived forward Javan Johnson.,1610612744.0,warriors,1641881.0,javan-johnson,0.0,Waive 1120833
+Signing,2024-08-29,Golden State Warriors re-signed guard Stephen Curry to a Veteran Extension.,1610612744.0,warriors,201939.0,stephen-curry,0.0,Signing 1120591
+Signing,2024-07-16,Golden State Warriors signed guard Daeqwon Plowden to a Two-Way Contract.,1610612744.0,warriors,1631342.0,daeqwon-plowden,0.0,Signing 1120217
+Signing,2024-07-08,Golden State Warriors signed guard De'Anthony Melton to a Contract.,1610612744.0,warriors,1629001.0,de'anthony-melton,0.0,Signing 1120097
+Trade,2024-07-06,Golden State Warriors received forward Kyle Anderson from Minnesota Timberwolves.,1610612744.0,warriors,203937.0,kyle-anderson,1610612750.0,Trade 2024009
+Trade,2024-07-06,Golden State Warriors received guard Buddy Hield from Philadelphia 76ers.,1610612744.0,warriors,1627741.0,buddy-hield,1610612755.0,Trade 2024009
+Signing,2024-07-03,Golden State Warriors signed guard Reece Beekman to a Two-Way Contract.,1610612744.0,warriors,1641736.0,reece-beekman,0.0,Signing 1119793
+Waive,2024-06-30,Golden State Warriors waived guard Chris Paul.,1610612744.0,warriors,101108.0,chris-paul,0.0,Waive 1119741
+Trade,2024-06-27,Golden State Warriors received forward Lindy Waters III from Oklahoma City Thunder.,1610612744.0,warriors,1630322.0,lindy-waters-iii,1610612760.0,Trade 2023057
+ContractConverted,2024-04-14,Golden State Warriors converted the contract of forward Usman Garuba to an NBA Contract.,1610612744.0,warriors,1630586.0,usman-garuba,0.0,ContractConverted 1116754
+ContractConverted,2024-02-22,Golden State Warriors converted the contract of guard Lester Quinones to an NBA Contract.,1610612744.0,warriors,1631311.0,lester-quinones,0.0,ContractConverted 1114072
+Signing,2024-02-22,Golden State Warriors signed guard Pat Spencer to a Two-Way Contract.,1610612744.0,warriors,1630311.0,pat-spencer,0.0,Signing 1114092
+Trade,2024-02-08,Golden State Warriors received draft consideration from Indiana Pacers.,1610612744.0,warriors,0.0,,1610612754.0,Trade 2023037
+Signing,2023-11-07,Golden State Warriors re-signed forward Gui Santos to a Rest-of-Season Contract.,1610612744.0,warriors,1630611.0,gui-santos,0.0,Signing 1108524
+Waive,2023-10-21,Golden State Warriors waived forward Rudy Gay.,1610612744.0,warriors,200752.0,rudy-gay,0.0,Waive 1106832
+Waive,2023-10-21,Golden State Warriors waived guard Rodney McGruder.,1610612744.0,warriors,203585.0,rodney-mcgruder,0.0,Waive 1106833
+Waive,2023-10-19,Golden State Warriors waived guard Javonte Green.,1610612744.0,warriors,1629750.0,javonte-green,0.0,Waive 1106595
+Waive,2023-10-18,Golden State Warriors waived guard Yuri Collins.,1610612744.0,warriors,1641879.0,yuri-collins,0.0,Waive 1106502
+Waive,2023-10-16,Golden State Warriors waived guard Kendric Davis.,1610612744.0,warriors,1630660.0,kendric-davis,0.0,Waive 1106322
+Waive,2023-10-16,Golden State Warriors waived forward Javan Johnson.,1610612744.0,warriors,1641881.0,javan-johnson,0.0,Waive 1106323
+Waive,2023-10-16,Golden State Warriors waived guard Donovan Williams.,1610612744.0,warriors,1631495.0,donovan-williams,0.0,Waive 1106324
+Signing,2023-09-28,Golden State Warriors signed guard Jerome Robinson to a Two-Way Contract.,1610612744.0,warriors,1629010.0,jerome-robinson,0.0,Signing 1105584
+Waive,2023-09-28,Golden State Warriors waived center Jayce Johnson.,1610612744.0,warriors,1631384.0,jayce-johnson,0.0,Waive 1105612
+Signing,2023-09-25,Golden State Warriors signed forward Usman Garuba to a Two-Way Contract.,1610612744.0,warriors,1630586.0,usman-garuba,0.0,Signing 1105428
+Signing,2023-07-22,Golden State Warriors re-signed guard Lester Quinones to a Two-Way Contract.,1610612744.0,warriors,1631311.0,lester-quinones,0.0,Signing 1104663
+Signing,2023-07-12,Golden State Warriors signed forward Dario Saric to a Contract.,1610612744.0,warriors,203967.0,dario-saric,0.0,Signing 1104542
+Signing,2023-07-08,Golden State Warriors re-signed forward Draymond Green to a Contract.,1610612744.0,warriors,203110.0,draymond-green,0.0,Signing 1104449
+Signing,2023-07-06,Golden State Warriors signed guard Cory Joseph to a Contract.,1610612744.0,warriors,202709.0,cory-joseph,0.0,Signing 1104389
+Signing,2023-07-06,Golden State Warriors re-signed forward Trayce Jackson-Davis to a Contract.,1610612744.0,warriors,1631218.0,trayce-jackson-davis,0.0,Signing 1104400
+Trade,2023-07-06,Golden State Warriors received guard Chris Paul from Washington Wizards.,1610612744.0,warriors,101108.0,chris-paul,1610612764.0,Trade 2023004
+Signing,2023-07-03,Golden State Warriors re-signed guard Brandin Podziemski to a Rookie Scale Contract.,1610612744.0,warriors,1641764.0,brandin-podziemski,0.0,Signing 1104164
+ContractConverted,2023-03-17,Golden State Warriors converted the contract of forward Anthony Lamb to an NBA Contract.,1610612744.0,warriors,1630237.0,anthony-lamb,0.0,ContractConverted 1100498
+Signing,2023-03-17,Golden State Warriors signed guard Lester Quinones to a Two-Way Contract.,1610612744.0,warriors,1631311.0,lester-quinones,0.0,Signing 1100509
+Signing,2023-03-02,Golden State Warriors signed guard Lester Quinones to a 10-Day Contract.,1610612744.0,warriors,1631311.0,lester-quinones,0.0,Signing 1099892
+Trade,2023-02-09,Golden State Warriors received draft consideration from Atlanta Hawks.,1610612744.0,warriors,0.0,,1610612737.0,Trade 2022103
+Trade,2023-02-09,Golden State Warriors received guard Gary Payton II from Portland Trail Blazers.,1610612744.0,warriors,1627780.0,gary-payton-ii,1610612757.0,Trade 2022103

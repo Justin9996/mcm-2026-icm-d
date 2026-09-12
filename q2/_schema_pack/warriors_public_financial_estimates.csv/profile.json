@@ -1,0 +1,35 @@
+﻿{
+    "rel_path":  "warriors_public_financial_estimates.csv",
+    "bytes":  256,
+    "delimiter":  ",",
+    "n_cols":  5,
+    "columns":  [
+                    "season",
+                    "total_revenue_usd_m",
+                    "operating_income_usd_m",
+                    "sponsorship_revenue_usd_m",
+                    "source"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "total_revenue_usd_m",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "operating_income_usd_m",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "sponsorship_revenue_usd_m",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "source",
+                         "inferred":  "string"
+                     }
+                 ]
+}

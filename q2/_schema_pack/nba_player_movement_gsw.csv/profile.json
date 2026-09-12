@@ -1,0 +1,55 @@
+﻿{
+    "rel_path":  "nba_player_movement_gsw.csv",
+    "bytes":  11705,
+    "delimiter":  ",",
+    "n_cols":  9,
+    "columns":  [
+                    "Transaction_Type",
+                    "TRANSACTION_DATE",
+                    "TRANSACTION_DESCRIPTION",
+                    "TEAM_ID",
+                    "TEAM_SLUG",
+                    "PLAYER_ID",
+                    "PLAYER_SLUG",
+                    "Additional_Sort",
+                    "GroupSort"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Transaction_Type",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "TRANSACTION_DATE",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "TRANSACTION_DESCRIPTION",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "TEAM_ID",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "TEAM_SLUG",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "PLAYER_ID",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "PLAYER_SLUG",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Additional_Sort",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "GroupSort",
+                         "inferred":  "string"
+                     }
+                 ]
+}

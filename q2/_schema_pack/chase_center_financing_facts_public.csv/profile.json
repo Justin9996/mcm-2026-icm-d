@@ -1,0 +1,35 @@
+﻿{
+    "rel_path":  "chase_center_financing_facts_public.csv",
+    "bytes":  422,
+    "delimiter":  ",",
+    "n_cols":  5,
+    "columns":  [
+                    "item",
+                    "value",
+                    "unit",
+                    "modeling_use",
+                    "source"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "item",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "value",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "unit",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "modeling_use",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "source",
+                         "inferred":  "string"
+                     }
+                 ]
+}

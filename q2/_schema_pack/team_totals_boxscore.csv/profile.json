@@ -1,0 +1,125 @@
+﻿{
+    "rel_path":  "team_totals_boxscore.csv",
+    "bytes":  14543,
+    "delimiter":  ",",
+    "n_cols":  23,
+    "columns":  [
+                    "game_id",
+                    "team_id",
+                    "team_tricode",
+                    "team_name",
+                    "is_home",
+                    "points",
+                    "assists",
+                    "rebounds_total",
+                    "rebounds_off",
+                    "rebounds_def",
+                    "steals",
+                    "blocks",
+                    "turnovers",
+                    "fouls_personal",
+                    "fgm",
+                    "fga",
+                    "tpm",
+                    "tpa",
+                    "ftm",
+                    "fta",
+                    "fg_pct",
+                    "tp_pct",
+                    "ft_pct"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "is_home",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "points",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "assists",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_total",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_off",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_def",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "steals",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "blocks",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "turnovers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fouls_personal",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fgm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fga",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpa",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fta",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fg_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tp_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ft_pct",
+                         "inferred":  "number"
+                     }
+                 ]
+}

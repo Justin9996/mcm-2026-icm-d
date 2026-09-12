@@ -1,0 +1,17 @@
+{
+  "demand_model": "Ridge(Standardized) on log(attendance)",
+  "features": [
+    "p_win",
+    "star_index",
+    "is_weekend",
+    "opp_strength",
+    "rest_days",
+    "occ_lag1",
+    "log_wiki_gsw",
+    "injury_updates_7d"
+  ],
+  "cv_mae_mean": 8.881784197001252e-16,
+  "cv_rmse_mean": 8.881784197001252e-16,
+  "cv_r2_mean": 0.5,
+  "n_games": 27
+}

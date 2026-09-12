@@ -1,0 +1,100 @@
+﻿{
+    "rel_path":  "2024-25\\games_boxscore.csv",
+    "bytes":  11700,
+    "delimiter":  ",",
+    "n_cols":  18,
+    "columns":  [
+                    "game_id",
+                    "game_time_local",
+                    "game_time_utc",
+                    "game_status",
+                    "game_status_text",
+                    "period",
+                    "home_team_id",
+                    "home_tricode",
+                    "home_score",
+                    "away_team_id",
+                    "away_tricode",
+                    "away_score",
+                    "arena_name",
+                    "arena_city",
+                    "arena_state",
+                    "attendance",
+                    "sellout",
+                    "officials_count"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_time_local",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "game_time_utc",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "game_status",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_status_text",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "period",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "home_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "home_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "away_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "away_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "away_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "arena_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_state",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "attendance",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "sellout",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "officials_count",
+                         "inferred":  "number"
+                     }
+                 ]
+}

@@ -1,0 +1,1 @@
+﻿team_name,team_rank,total_followers,average_followers,players_count,source_team_url

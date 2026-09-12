@@ -1,0 +1,9 @@
+{
+  "nba_player_movement_json": {
+    "source_url": "https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json",
+    "fetched_at_utc": "2026-01-30T12:50:44.838889+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "error": null
+  }
+}

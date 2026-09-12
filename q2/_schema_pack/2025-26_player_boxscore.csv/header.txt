@@ -1,0 +1,1 @@
+﻿game_id,is_home,team_id,team_tricode,player_id,player_name,position,starter,onCourt,played,minutes,seconds,fgm,fga,fgp,tpm,tpa,tpp,ftm,fta,ftp,oreb,dreb,reb,ast,stl,blk,tov,pf,pts,plusMinus

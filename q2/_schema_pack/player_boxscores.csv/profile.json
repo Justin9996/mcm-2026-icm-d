@@ -1,0 +1,170 @@
+﻿{
+    "rel_path":  "player_boxscores.csv",
+    "bytes":  306638,
+    "delimiter":  ",",
+    "n_cols":  32,
+    "columns":  [
+                    "game_id",
+                    "team_id",
+                    "team_tricode",
+                    "team_name",
+                    "team_city",
+                    "is_home",
+                    "person_id",
+                    "player_name",
+                    "starter",
+                    "played",
+                    "status",
+                    "minutes_iso",
+                    "minutes",
+                    "points",
+                    "assists",
+                    "rebounds_total",
+                    "rebounds_off",
+                    "rebounds_def",
+                    "steals",
+                    "blocks",
+                    "turnovers",
+                    "fouls_personal",
+                    "fgm",
+                    "fga",
+                    "fg_pct",
+                    "tpm",
+                    "tpa",
+                    "tp_pct",
+                    "ftm",
+                    "fta",
+                    "ft_pct",
+                    "plus_minus"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "is_home",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "person_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "player_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "starter",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "played",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "status",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "minutes_iso",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "minutes",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "points",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "assists",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_total",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_off",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "rebounds_def",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "steals",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "blocks",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "turnovers",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fouls_personal",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fgm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fga",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fg_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpa",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tp_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fta",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ft_pct",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "plus_minus",
+                         "inferred":  "number"
+                     }
+                 ]
+}

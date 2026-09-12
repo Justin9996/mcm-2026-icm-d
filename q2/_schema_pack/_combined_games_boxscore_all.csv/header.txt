@@ -1,0 +1,1 @@
+﻿game_id,game_time_local,game_time_utc,game_status,game_status_text,period,home_team_id,home_tricode,home_score,away_team_id,away_tricode,away_score,arena_name,arena_city,arena_state,attendance,sellout,officials_count

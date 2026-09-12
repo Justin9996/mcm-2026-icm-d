@@ -1,0 +1,30 @@
+﻿{
+    "rel_path":  "nba_pr_posts.csv",
+    "bytes":  4555,
+    "delimiter":  ",",
+    "n_cols":  4,
+    "columns":  [
+                    "url",
+                    "title",
+                    "published_date",
+                    "snippet_500"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "url",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "title",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "published_date",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "snippet_500",
+                         "inferred":  "string"
+                     }
+                 ]
+}

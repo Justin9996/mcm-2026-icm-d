@@ -1,0 +1,135 @@
+﻿{
+    "rel_path":  "_combined\\team_totals_boxscore_all.csv",
+    "bytes":  59220,
+    "delimiter":  ",",
+    "n_cols":  25,
+    "columns":  [
+                    "game_id",
+                    "is_home",
+                    "team_id",
+                    "team_tricode",
+                    "score",
+                    "minutes",
+                    "fgm",
+                    "fga",
+                    "fgp",
+                    "tpm",
+                    "tpa",
+                    "tpp",
+                    "ftm",
+                    "fta",
+                    "ftp",
+                    "oreb",
+                    "dreb",
+                    "reb",
+                    "ast",
+                    "stl",
+                    "blk",
+                    "tov",
+                    "pf",
+                    "pts",
+                    "plusMinus"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "is_home",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "minutes",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "fgm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fga",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fgp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpa",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fta",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "oreb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "dreb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "reb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ast",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "stl",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "blk",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tov",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "pf",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "pts",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "plusMinus",
+                         "inferred":  "empty"
+                     }
+                 ]
+}

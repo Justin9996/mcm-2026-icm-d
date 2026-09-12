@@ -1,0 +1,312 @@
+﻿[
+    {
+        "rel_path":  "25-26injury.csv",
+        "bytes":  17684,
+        "mtime":  "\/Date(1769750320872)\/"
+    },
+    {
+        "rel_path":  "bref_contracts_gsw.csv",
+        "bytes":  4121,
+        "mtime":  "\/Date(1769774013933)\/"
+    },
+    {
+        "rel_path":  "chase_center_financing_facts_public.csv",
+        "bytes":  422,
+        "mtime":  "\/Date(1769762655529)\/"
+    },
+    {
+        "rel_path":  "games.csv",
+        "bytes":  8692,
+        "mtime":  "\/Date(1769743863694)\/"
+    },
+    {
+        "rel_path":  "games_boxscore.csv",
+        "bytes":  6817,
+        "mtime":  "\/Date(1769748856997)\/"
+    },
+    {
+        "rel_path":  "gsw_gains_drops.csv",
+        "bytes":  10366,
+        "mtime":  "\/Date(1769753440549)\/"
+    },
+    {
+        "rel_path":  "gsw_games.csv",
+        "bytes":  16187,
+        "mtime":  "\/Date(1769748037460)\/"
+    },
+    {
+        "rel_path":  "gsw_games_results_2025_26_completed_to_date.csv",
+        "bytes":  4017,
+        "mtime":  "\/Date(1769739648597)\/"
+    },
+    {
+        "rel_path":  "gsw_players.csv",
+        "bytes":  5707,
+        "mtime":  "\/Date(1769753440549)\/"
+    },
+    {
+        "rel_path":  "gsw_schedule_results_2025_26_full.csv",
+        "bytes":  10541,
+        "mtime":  "\/Date(1769739466521)\/"
+    },
+    {
+        "rel_path":  "gsw_team.csv",
+        "bytes":  206,
+        "mtime":  "\/Date(1769753440547)\/"
+    },
+    {
+        "rel_path":  "injuries_official.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769749432011)\/"
+    },
+    {
+        "rel_path":  "nbacaptracker_gsw_table1.csv",
+        "bytes":  1904,
+        "mtime":  "\/Date(1769773997939)\/"
+    },
+    {
+        "rel_path":  "nbacaptracker_gsw_table2.csv",
+        "bytes":  335,
+        "mtime":  "\/Date(1769773997940)\/"
+    },
+    {
+        "rel_path":  "nbacaptracker_gsw_table3.csv",
+        "bytes":  703,
+        "mtime":  "\/Date(1769773997941)\/"
+    },
+    {
+        "rel_path":  "nbacaptracker_gsw_table4.csv",
+        "bytes":  267,
+        "mtime":  "\/Date(1769773997943)\/"
+    },
+    {
+        "rel_path":  "nba_national_media_rights_deals.csv",
+        "bytes":  471,
+        "mtime":  "\/Date(1769762592317)\/"
+    },
+    {
+        "rel_path":  "nba_player_movement_all.csv",
+        "bytes":  410082,
+        "mtime":  "\/Date(1769777444890)\/"
+    },
+    {
+        "rel_path":  "nba_player_movement_gsw.csv",
+        "bytes":  11705,
+        "mtime":  "\/Date(1769777444893)\/"
+    },
+    {
+        "rel_path":  "nba_pr_posts.csv",
+        "bytes":  4555,
+        "mtime":  "\/Date(1769761185406)\/"
+    },
+    {
+        "rel_path":  "officials.csv",
+        "bytes":  7441,
+        "mtime":  "\/Date(1769748857013)\/"
+    },
+    {
+        "rel_path":  "player_boxscore.csv",
+        "bytes":  214142,
+        "mtime":  "\/Date(1769748857012)\/"
+    },
+    {
+        "rel_path":  "player_boxscores.csv",
+        "bytes":  306638,
+        "mtime":  "\/Date(1769743863705)\/"
+    },
+    {
+        "rel_path":  "salaries_spotrac.csv",
+        "bytes":  1623,
+        "mtime":  "\/Date(1769749439054)\/"
+    },
+    {
+        "rel_path":  "schedule_full.csv",
+        "bytes":  214200,
+        "mtime":  "\/Date(1769748037447)\/"
+    },
+    {
+        "rel_path":  "team_totals_boxscore.csv",
+        "bytes":  14543,
+        "mtime":  "\/Date(1769743863707)\/"
+    },
+    {
+        "rel_path":  "tickets_seatgeek.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769748881040)\/"
+    },
+    {
+        "rel_path":  "warriors_major_sponsorship_deals_public.csv",
+        "bytes":  564,
+        "mtime":  "\/Date(1769762634499)\/"
+    },
+    {
+        "rel_path":  "warriors_public_financial_estimates.csv",
+        "bytes":  256,
+        "mtime":  "\/Date(1769762614302)\/"
+    },
+    {
+        "rel_path":  "wiki_pageviews_daily.csv",
+        "bytes":  402898,
+        "mtime":  "\/Date(1769761194898)\/"
+    },
+    {
+        "rel_path":  "wiki_pageviews_monthly.csv",
+        "bytes":  8205,
+        "mtime":  "\/Date(1769761194906)\/"
+    },
+    {
+        "rel_path":  "2023-24\\games_boxscore.csv",
+        "bytes":  11734,
+        "mtime":  "\/Date(1769747440900)\/"
+    },
+    {
+        "rel_path":  "2023-24\\gsw_games.csv",
+        "bytes":  17171,
+        "mtime":  "\/Date(1769747348651)\/"
+    },
+    {
+        "rel_path":  "2023-24\\injuries_official.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769747675078)\/"
+    },
+    {
+        "rel_path":  "2023-24\\officials.csv",
+        "bytes":  12727,
+        "mtime":  "\/Date(1769747440923)\/"
+    },
+    {
+        "rel_path":  "2023-24\\player_boxscore.csv",
+        "bytes":  365813,
+        "mtime":  "\/Date(1769747440921)\/"
+    },
+    {
+        "rel_path":  "2023-24\\salaries_spotrac.csv",
+        "bytes":  1623,
+        "mtime":  "\/Date(1769747681933)\/"
+    },
+    {
+        "rel_path":  "2023-24\\schedule_full.csv",
+        "bytes":  236079,
+        "mtime":  "\/Date(1769747348642)\/"
+    },
+    {
+        "rel_path":  "2023-24\\team_totals_boxscore.csv",
+        "bytes":  23527,
+        "mtime":  "\/Date(1769747440905)\/"
+    },
+    {
+        "rel_path":  "2023-24\\tickets_seatgeek.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769747465551)\/"
+    },
+    {
+        "rel_path":  "2024-25\\games_boxscore.csv",
+        "bytes":  11700,
+        "mtime":  "\/Date(1769747777911)\/"
+    },
+    {
+        "rel_path":  "2024-25\\gsw_games.csv",
+        "bytes":  17127,
+        "mtime":  "\/Date(1769747689869)\/"
+    },
+    {
+        "rel_path":  "2024-25\\injuries_official.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769748019770)\/"
+    },
+    {
+        "rel_path":  "2024-25\\officials.csv",
+        "bytes":  12849,
+        "mtime":  "\/Date(1769747777933)\/"
+    },
+    {
+        "rel_path":  "2024-25\\player_boxscore.csv",
+        "bytes":  363517,
+        "mtime":  "\/Date(1769747777932)\/"
+    },
+    {
+        "rel_path":  "2024-25\\salaries_spotrac.csv",
+        "bytes":  1623,
+        "mtime":  "\/Date(1769748026333)\/"
+    },
+    {
+        "rel_path":  "2024-25\\schedule_full.csv",
+        "bytes":  235977,
+        "mtime":  "\/Date(1769747689860)\/"
+    },
+    {
+        "rel_path":  "2024-25\\team_totals_boxscore.csv",
+        "bytes":  23476,
+        "mtime":  "\/Date(1769747777916)\/"
+    },
+    {
+        "rel_path":  "2024-25\\tickets_seatgeek.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769747802561)\/"
+    },
+    {
+        "rel_path":  "2025-26\\games_boxscore.csv",
+        "bytes":  6817,
+        "mtime":  "\/Date(1769748856997)\/"
+    },
+    {
+        "rel_path":  "2025-26\\gsw_games.csv",
+        "bytes":  16187,
+        "mtime":  "\/Date(1769748037460)\/"
+    },
+    {
+        "rel_path":  "2025-26\\injuries_official.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769749432011)\/"
+    },
+    {
+        "rel_path":  "2025-26\\officials.csv",
+        "bytes":  7441,
+        "mtime":  "\/Date(1769748857013)\/"
+    },
+    {
+        "rel_path":  "2025-26\\player_boxscore.csv",
+        "bytes":  214142,
+        "mtime":  "\/Date(1769748857012)\/"
+    },
+    {
+        "rel_path":  "2025-26\\salaries_spotrac.csv",
+        "bytes":  1623,
+        "mtime":  "\/Date(1769749439054)\/"
+    },
+    {
+        "rel_path":  "2025-26\\schedule_full.csv",
+        "bytes":  214200,
+        "mtime":  "\/Date(1769748037447)\/"
+    },
+    {
+        "rel_path":  "2025-26\\team_totals_boxscore.csv",
+        "bytes":  13568,
+        "mtime":  "\/Date(1769748857003)\/"
+    },
+    {
+        "rel_path":  "2025-26\\tickets_seatgeek.csv",
+        "bytes":  5,
+        "mtime":  "\/Date(1769748881040)\/"
+    },
+    {
+        "rel_path":  "_combined\\games_boxscore_all.csv",
+        "bytes":  29387,
+        "mtime":  "\/Date(1769749439095)\/"
+    },
+    {
+        "rel_path":  "_combined\\officials_all.csv",
+        "bytes":  31606,
+        "mtime":  "\/Date(1769749439236)\/"
+    },
+    {
+        "rel_path":  "_combined\\player_boxscore_all.csv",
+        "bytes":  927784,
+        "mtime":  "\/Date(1769749439205)\/"
+    },
+    {
+        "rel_path":  "_combined\\team_totals_boxscore_all.csv",
+        "bytes":  59220,
+        "mtime":  "\/Date(1769749439120)\/"
+    }
+]

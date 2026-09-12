@@ -1,0 +1,1 @@
+﻿game_id,team_id,team_tricode,team_name,team_city,is_home,person_id,player_name,starter,played,status,minutes_iso,minutes,points,assists,rebounds_total,rebounds_off,rebounds_def,steals,blocks,turnovers,fouls_personal,fgm,fga,fg_pct,tpm,tpa,tp_pct,ftm,fta,ft_pct,plus_minus

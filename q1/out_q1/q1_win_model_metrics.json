@@ -1,0 +1,17 @@
+{
+  "win_model": "LogisticRegression(Standardized)",
+  "features": [
+    "rest_days",
+    "is_weekend",
+    "opp_strength",
+    "star_points_lag1",
+    "star_minutes_lag1",
+    "log_wiki_gsw",
+    "log_wiki_curry",
+    "injury_updates_7d"
+  ],
+  "cv_accuracy_mean": 0.6000000000000001,
+  "cv_auc_mean": 0.45833333333333326,
+  "cv_logloss_mean": 0.7599807099817966,
+  "n_games": 27
+}

@@ -1,0 +1,45 @@
+﻿{
+    "rel_path":  "wiki_pageviews_daily.csv",
+    "bytes":  402898,
+    "delimiter":  ",",
+    "n_cols":  7,
+    "columns":  [
+                    "date",
+                    "project",
+                    "article",
+                    "views",
+                    "access",
+                    "agent",
+                    "granularity"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "date",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "project",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "article",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "views",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "access",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "agent",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "granularity",
+                         "inferred":  "string"
+                     }
+                 ]
+}

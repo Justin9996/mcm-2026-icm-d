@@ -1,0 +1,65 @@
+﻿{
+    "rel_path":  "2023-24\\salaries_spotrac.csv",
+    "bytes":  1623,
+    "delimiter":  ",",
+    "n_cols":  11,
+    "columns":  [
+                    "Player (15 of 15 + 3 of 3 TW )",
+                    "Pos",
+                    "Age",
+                    "Type",
+                    "Cap Hit",
+                    "Cap Hit Pct League Cap",
+                    "Base Salary",
+                    "Incentives Likely",
+                    "Incentives Unlikely",
+                    "Trade Bonus Proration",
+                    "Guaranteed"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Player (15 of 15 + 3 of 3 TW )",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Pos",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Age",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "Type",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Cap Hit",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Cap Hit Pct League Cap",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Base Salary",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Incentives Likely",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Incentives Unlikely",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Trade Bonus Proration",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Guaranteed",
+                         "inferred":  "string"
+                     }
+                 ]
+}

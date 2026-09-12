@@ -1,0 +1,148 @@
+season,date,home_away,opponent_abbr,result,team_pts,opp_pts,start_time_et,status,stage,score_diff,win
+2025-26,2025-10-05,Home,LAL,W,111.0,103.0,,Final,Preseason,8.0,1.0
+2025-26,2025-10-08,Home,POR,W,129.0,123.0,,Final,Preseason,6.0,1.0
+2025-26,2025-10-12,Away,LAL,L,116.0,126.0,,Final,Preseason,-10.0,0.0
+2025-26,2025-10-14,Away,POR,W,118.0,111.0,,Final,Preseason,7.0,1.0
+2025-26,2025-10-17,Home,LAC,L,103.0,106.0,,Final,Preseason,-3.0,0.0
+2025-26,2025-10-19,Home,SAC,L,113.0,115.0,,Final,Preseason,-2.0,0.0
+2025-26,2025-10-21,Away,LAL,W,119.0,109.0,,Final,Regular Season,10.0,1.0
+2025-26,2025-10-23,Home,DEN,W,137.0,131.0,,Final,Regular Season,6.0,1.0
+2025-26,2025-10-24,Away,POR,L,119.0,139.0,,Final,Regular Season,-20.0,0.0
+2025-26,2025-10-27,Home,MEM,W,131.0,118.0,,Final,Regular Season,13.0,1.0
+2025-26,2025-10-28,Home,LAC,W,98.0,79.0,,Final,Regular Season,19.0,1.0
+2025-26,2025-10-30,Away,MIL,L,110.0,120.0,,Final,Regular Season,-10.0,0.0
+2025-26,2025-11-01,Away,IND,L,109.0,114.0,,Final,Regular Season,-5.0,0.0
+2025-26,2025-11-04,Home,PHX,W,118.0,107.0,,Final,Regular Season,11.0,1.0
+2025-26,2025-11-05,Away,SAC,L,116.0,121.0,,Final,Regular Season,-5.0,0.0
+2025-26,2025-11-07,Away,DEN,L,104.0,129.0,,Final,Regular Season,-25.0,0.0
+2025-26,2025-11-09,Home,IND,W,114.0,83.0,,Final,Regular Season,31.0,1.0
+2025-26,2025-11-11,Home,DET,W,117.0,88.0,,Final,Regular Season,29.0,1.0
+2025-26,2025-11-13,Away,UTA,L,107.0,114.0,,Final,Regular Season,-7.0,0.0
+2025-26,2025-11-15,Away,LAL,W,137.0,126.0,,Final,Regular Season,11.0,1.0
+2025-26,2025-11-16,Away,NOP,W,124.0,106.0,,Final,Regular Season,18.0,1.0
+2025-26,2025-11-18,Away,ORL,L,113.0,121.0,,Final,Regular Season,-8.0,0.0
+2025-26,2025-11-19,Away,MIA,L,96.0,110.0,,Final,Regular Season,-14.0,0.0
+2025-26,2025-11-21,Home,POR,L,123.0,127.0,,Final,Regular Season,-4.0,0.0
+2025-26,2025-11-23,Home,NOP,W,123.0,106.0,,Final,Regular Season,17.0,1.0
+2025-26,2025-11-25,Away,PHX,L,110.0,124.0,,Final,Regular Season,-14.0,0.0
+2025-26,2025-11-26,Away,UTA,W,123.0,111.0,,Final,Regular Season,12.0,1.0
+2025-26,2025-11-28,Home,MIN,W,130.0,107.0,,Final,Regular Season,23.0,1.0
+2025-26,2025-11-30,Home,OKC,L,105.0,107.0,,Final,Regular Season,-2.0,0.0
+2025-26,2025-12-02,Away,HOU,L,98.0,103.0,,Final,Regular Season,-5.0,0.0
+2025-26,2025-12-04,Away,MIN,L,97.0,112.0,,Final,Regular Season,-15.0,0.0
+2025-26,2025-12-06,Home,MEM,W,124.0,100.0,,Final,Regular Season,24.0,1.0
+2025-26,2025-12-08,Home,HOU,W,127.0,115.0,,Final,Regular Season,12.0,1.0
+2025-26,2025-12-10,Away,MEM,L,110.0,114.0,,Final,Regular Season,-4.0,0.0
+2025-26,2025-12-12,Away,MIN,L,112.0,120.0,,Final,Regular Season,-8.0,0.0
+2025-26,2025-12-14,Away,POR,L,131.0,136.0,,Final,Regular Season,-5.0,0.0
+2025-26,2025-12-16,Home,UTA,W,132.0,111.0,,Final,Regular Season,21.0,1.0
+2025-26,2025-12-18,Away,PHX,L,98.0,99.0,,Final,Regular Season,-1.0,0.0
+2025-26,2025-12-20,Home,PHX,W,119.0,116.0,,Final,Regular Season,3.0,1.0
+2025-26,2025-12-22,Home,ORL,W,120.0,97.0,,Final,Regular Season,23.0,1.0
+2025-26,2025-12-25,Home,DAL,W,126.0,116.0,,Final,Regular Season,10.0,1.0
+2025-26,2025-12-28,Away,TOR,L,127.0,141.0,,Final,Regular Season,-14.0,0.0
+2025-26,2025-12-29,Away,BKN,W,120.0,107.0,,Final,Regular Season,13.0,1.0
+2025-26,2025-12-31,Away,CHA,W,132.0,125.0,,Final,Regular Season,7.0,1.0
+2025-26,2026-01-02,Home,OKC,L,94.0,131.0,,Final,Regular Season,-37.0,0.0
+2025-26,2026-01-03,Home,UTA,W,123.0,114.0,,Final,Regular Season,9.0,1.0
+2025-26,2026-01-05,Away,LAC,L,102.0,103.0,,Final,Regular Season,-1.0,0.0
+2025-26,2026-01-07,Home,MIL,L,120.0,113.0,,Final,Regular Season,7.0,1.0
+2025-26,2026-01-09,Home,SAC,L,137.0,103.0,,Final,Regular Season,34.0,1.0
+2025-26,2026-01-11,Home,ATL,L,111.0,124.0,,Final,Regular Season,-13.0,0.0
+2025-26,2026-01-13,Home,POR,W,119.0,97.0,,Final,Regular Season,22.0,1.0
+2025-26,2026-01-15,Home,NYK,W,126.0,113.0,,Final,Regular Season,13.0,1.0
+2025-26,2026-01-17,Home,CHA,W,136.0,116.0,,Final,Regular Season,20.0,1.0
+2025-26,2026-01-19,Home,MIA,W,135.0,112.0,,Final,Regular Season,23.0,1.0
+2025-26,2026-01-20,Home,TOR,L,127.0,145.0,,Final,Regular Season,-18.0,0.0
+2025-26,2026-01-22,Away,DAL,L,115.0,123.0,,Final,Regular Season,-8.0,0.0
+2025-26,2026-01-25,Away,MIN,W,111.0,85.0,,Final,Regular Season,26.0,1.0
+2025-26,2026-01-26,Away,MIN,L,83.0,108.0,,Final,Regular Season,-25.0,0.0
+2025-26,2026-01-28,Away,UTA,W,140.0,124.0,,Final,Regular Season,16.0,1.0
+2025-26,2026-01-30,Home,DET,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-03,Home,PHI,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-05,Away,PHX,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-07,Away,LAL,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-09,Home,MEM,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-11,Home,SAS,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-19,Home,BOS,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-22,Home,DEN,,,3:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-24,Away,NOP,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-25,Away,MEM,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-02-28,Home,LAL,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-02,Home,LAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-05,Away,HOU,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-07,Away,OKC,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-09,Away,UTA,,,9:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-10,Home,CHI,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-13,Home,MIN,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-15,Away,NYK,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-17,Away,BRK,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-19,Away,ATL,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-21,Home,WAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-23,Home,CLE,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-25,Away,WAS,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-27,Home,MIL,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-29,Home,IND,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-03-31,Away,CLE,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-02,Away,CHI,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-04,Home,SAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-06,Home,OKC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-08,Away,DEN,,,9:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-10,Away,LAC,,,10:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-11,Home,LAL,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-14,Home,PHX,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-16,Away,SAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-18,Away,LAL,,,3:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-19,Home,SAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-21,Home,HOU,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-23,Away,PHX,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-25,Away,SAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-27,Home,UTA,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-04-29,Away,POR,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-01,Away,DET,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-03,Home,IND,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-05,Home,DAL,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-07,Away,ORL,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-09,Away,TOR,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-11,Home,BRK,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-13,Home,ATL,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-15,Away,NYK,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-17,Away,CHA,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-19,Away,MIA,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-21,Home,NOP,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-23,Home,MIN,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-25,Home,PHI,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-27,Away,BOS,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-29,Away,DEN,,,9:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-05-31,Away,LAL,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-02,Home,LAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-04,Away,HOU,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-06,Away,OKC,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-08,Away,UTA,,,9:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-10,Home,CHI,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-12,Home,MIN,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-14,Away,NYK,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-16,Away,BRK,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-18,Away,ATL,,,7:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-20,Home,WAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-22,Home,CLE,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-24,Away,WAS,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-26,Home,MIL,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-28,Home,IND,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-06-30,Away,CLE,,,7:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-02,Away,CHI,,,8:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-04,Home,SAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-06,Home,OKC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-08,Away,DEN,,,9:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-10,Away,LAC,,,10:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-11,Home,LAL,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-14,Home,PHX,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-16,Away,SAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-18,Away,LAL,,,3:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-19,Home,SAC,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-21,Home,HOU,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-23,Away,PHX,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-25,Away,SAS,,,8:30 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-27,Home,UTA,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-29,Away,POR,,,10:00 pm ET,Scheduled,Regular Season,,
+2025-26,2026-07-31,Away,DET,,,7:00 pm ET,Scheduled,Regular Season,,

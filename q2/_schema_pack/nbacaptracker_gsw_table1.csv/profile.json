@@ -1,0 +1,55 @@
+﻿{
+    "rel_path":  "nbacaptracker_gsw_table1.csv",
+    "bytes":  1904,
+    "delimiter":  ",",
+    "n_cols":  9,
+    "columns":  [
+                    "Player",
+                    "POS",
+                    "Age",
+                    "2025-26",
+                    "2026-27",
+                    "2027-28",
+                    "2028-29",
+                    "2029-30",
+                    "source_url"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Player",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "POS",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Age",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "2025-26",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2026-27",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2027-28",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2028-29",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "2029-30",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "source_url",
+                         "inferred":  "string"
+                     }
+                 ]
+}

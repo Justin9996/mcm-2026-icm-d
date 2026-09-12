@@ -1,0 +1,55 @@
+﻿{
+    "rel_path":  "nba_national_media_rights_deals.csv",
+    "bytes":  471,
+    "delimiter":  ",",
+    "n_cols":  9,
+    "columns":  [
+                    "deal_id",
+                    "partners",
+                    "reported_total_value_usd",
+                    "start_season",
+                    "end_season",
+                    "years",
+                    "avg_value_per_year_usd",
+                    "avg_value_per_team_per_year_usd_equal_split_est",
+                    "source_note"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "deal_id",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "partners",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "reported_total_value_usd",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "start_season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "end_season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "years",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "avg_value_per_year_usd",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "avg_value_per_team_per_year_usd_equal_split_est",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "source_note",
+                         "inferred":  "string"
+                     }
+                 ]
+}

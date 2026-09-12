@@ -1,0 +1,130 @@
+﻿{
+    "rel_path":  "games.csv",
+    "bytes":  8692,
+    "delimiter":  ",",
+    "n_cols":  24,
+    "columns":  [
+                    "season",
+                    "team_tricode",
+                    "team_id",
+                    "game_id",
+                    "game_time_utc",
+                    "game_status",
+                    "game_status_text",
+                    "home_team_id",
+                    "home_tricode",
+                    "away_team_id",
+                    "away_tricode",
+                    "home_score",
+                    "away_score",
+                    "is_home",
+                    "gsw_score",
+                    "opp_score",
+                    "gsw_win",
+                    "attendance",
+                    "sellout",
+                    "arena_name",
+                    "arena_city",
+                    "arena_state",
+                    "arena_country",
+                    "officials_count"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "season",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_time_utc",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "game_status",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "game_status_text",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "home_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "away_team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "away_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "home_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "away_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "is_home",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "gsw_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "opp_score",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "gsw_win",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "attendance",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "sellout",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "arena_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_city",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_state",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "arena_country",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "officials_count",
+                         "inferred":  "number"
+                     }
+                 ]
+}

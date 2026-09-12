@@ -1,0 +1,3 @@
+deal_id,partners,reported_total_value_usd,start_season,end_season,years,avg_value_per_year_usd,avg_value_per_team_per_year_usd_equal_split_est,source_note
+2014_ESPN_TNT,Disney(ESPN)+Turner(TNT),24000000000,2016-17,2024-25,9,2666666666.67,88888888.89,"9-year $24B widely reported for 2016-17..2024-25"
+2024_2025_Deal,Disney(ESPN)+NBCUniversal+Amazon,76000000000,2025-26,2035-36,11,6909090909.09,230303030.30,"11-year ~$76B reported; starts 2025-26 per NBA announcements"

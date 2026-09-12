@@ -1,0 +1,165 @@
+﻿{
+    "rel_path":  "2023-24\\player_boxscore.csv",
+    "bytes":  365813,
+    "delimiter":  ",",
+    "n_cols":  31,
+    "columns":  [
+                    "game_id",
+                    "is_home",
+                    "team_id",
+                    "team_tricode",
+                    "player_id",
+                    "player_name",
+                    "position",
+                    "starter",
+                    "onCourt",
+                    "played",
+                    "minutes",
+                    "seconds",
+                    "fgm",
+                    "fga",
+                    "fgp",
+                    "tpm",
+                    "tpa",
+                    "tpp",
+                    "ftm",
+                    "fta",
+                    "ftp",
+                    "oreb",
+                    "dreb",
+                    "reb",
+                    "ast",
+                    "stl",
+                    "blk",
+                    "tov",
+                    "pf",
+                    "pts",
+                    "plusMinus"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "game_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "is_home",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "team_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "team_tricode",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "player_id",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "player_name",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "position",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "starter",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "onCourt",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "played",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "minutes",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "seconds",
+                         "inferred":  "empty"
+                     },
+                     {
+                         "col":  "fgm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fga",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fgp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpa",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tpp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftm",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "fta",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ftp",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "oreb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "dreb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "reb",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "ast",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "stl",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "blk",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "tov",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "pf",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "pts",
+                         "inferred":  "number"
+                     },
+                     {
+                         "col":  "plusMinus",
+                         "inferred":  "number"
+                     }
+                 ]
+}

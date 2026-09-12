@@ -1,0 +1,25 @@
+﻿{
+    "rel_path":  "bref_contracts_gsw.csv",
+    "bytes":  4121,
+    "delimiter":  ",",
+    "n_cols":  3,
+    "columns":  [
+                    "Player",
+                    "Notes",
+                    "source_url"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Player",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Notes",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "source_url",
+                         "inferred":  "string"
+                     }
+                 ]
+}

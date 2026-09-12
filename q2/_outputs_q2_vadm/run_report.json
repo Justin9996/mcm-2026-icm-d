@@ -1,0 +1,47 @@
+{
+  "target_season": "2025-26",
+  "cutoff_date": "2026-01-29",
+  "baseline": {
+    "roster_topN": 10,
+    "S_base": -2.0066592295136405,
+    "Star_base": 21.641298166869813,
+    "weights": {
+      "a": 0.9999999999999667,
+      "b": -3.3306690738753585e-14,
+      "c": 1.0,
+      "d": 1.0
+    },
+    "config": {
+      "eta1": 1.0,
+      "price_base": 120.0,
+      "lambda_risk": 1.0,
+      "cap_usd": 141000000.0
+    },
+    "attendance_scale": 0.001
+  },
+  "win_model": {
+    "beta": {
+      "const": 1.2013842034782887,
+      "S_game": 0.28824860930970464,
+      "Q_g": 0.009701301280019042,
+      "OppStrength": 0.30390360321796167
+    },
+    "auc_in_sample": 0.6208333333333333
+  },
+  "attendance_model": {
+    "gamma": {
+      "const": 9.801676286389442,
+      "p_hat": -8.881784197001252e-16,
+      "Star_g": -2.7755575615628914e-16,
+      "is_weekend": 2.6645352591003757e-15,
+      "OppPop": 0.0
+    },
+    "r2": -Infinity
+  },
+  "outputs": {
+    "ranking_csv": "candidate_ranking_all.csv",
+    "scatter_png": "scatter_dW_dA_risk_salary.png",
+    "win_roc_png": "win_model_roc.png",
+    "attendance_fit_png": "attendance_fit_pred_vs_actual.png"
+  }
+}

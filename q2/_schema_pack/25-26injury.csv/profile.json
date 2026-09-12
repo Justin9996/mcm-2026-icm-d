@@ -1,0 +1,35 @@
+﻿{
+    "rel_path":  "25-26injury.csv",
+    "bytes":  17684,
+    "delimiter":  ",",
+    "n_cols":  5,
+    "columns":  [
+                    "Player",
+                    "Team",
+                    "Update",
+                    "Description",
+                    "Player-additional"
+                ],
+    "inferred":  [
+                     {
+                         "col":  "Player",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Team",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Update",
+                         "inferred":  "datetime"
+                     },
+                     {
+                         "col":  "Description",
+                         "inferred":  "string"
+                     },
+                     {
+                         "col":  "Player-additional",
+                         "inferred":  "string"
+                     }
+                 ]
+}
