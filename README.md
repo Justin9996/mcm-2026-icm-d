@@ -38,24 +38,3 @@
 
 灵敏度检验表明上述结论在合理扰动范围内保持稳定。
 
-## 如何运行
-
-各脚本依赖见文件内 import（仓库未附 `requirements.txt`）：
-
-```bash
-pip install pandas numpy scipy matplotlib
-
-python q1/solve_problem1_dldm.py
-python q2/q2_vadm.py
-python q3/q3_expansion_mc.py
-```
-
-## 目录结构
-
-- `q1/` – `q5/` — 五个子问题的求解代码
-- `数据爬取/` — 数据采集脚本
-- `dataset/` — 原始数据集
-- `gsw_2025_26/`、`out_*` — 中间数据与求解输出
-- `图像/` — 论文配图
-- `论文/` — 论文相关文件
-- `最终稿.md` — 论文终稿
