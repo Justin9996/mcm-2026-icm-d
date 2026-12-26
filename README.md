@@ -54,8 +54,8 @@ cd q3; python q3_expansion_mc.py --n 5000 --travel L2 --market M2 --scenario all
 
 - `q1` 可调参数：`--data_dir`、`--out_dir`、`--team`、`--star`、`--asset_value`、`--base_debt`、`--interest_rate`、`--wacc`；输出 `q1_features.csv` 等 CSV 与 `fig1`–`fig3` 图。
 - `q2` 无命令行参数，用环境变量覆盖默认值：`Q2_DATA_ROOT`（数据目录，默认脚本所在目录，所以 `cd q2` 后直接跑即可）、`Q2_TARGET_SEASON`（默认 `2025-26`）、`Q2_CUTOFF_DATE`（可选）。
-- `q3` 参数：`--n`（蒙特卡洛次数，默认 5000）、`--scenario`（`S1`/`S2`/`S3`/`S4`/`all`）、`--travel`（`L1`/`L2`/`L3`）、`--market`（`M1`/`M2`/`M3`）、`--seed`（默认 42），另有 `--use_common_factor`、`--n_games`、`--target_wins`、`--kappa_base`、`--icr_shift` 等可选参数，不提供额外数据文件也能跑；结果写回当前目录。
+- `q3` 参数：`--n`（蒙特卡洛次数，默认 5000）、`--scenario`（`S1`/`S2`/`S3`/`S4`/`all`）、`--travel`（`L1`/`L2`/`L3`）、`--market`（`M1`/`M2`/`M3`）、`--seed`（默认 42），另有 `--use_common_factor`、`--n_games`、`--target_wins`、`--kappa_base`、`--icr_shift` 等可选参数，结果写回当前目录。
 
-`问题 4、5` 只保留了文字结论与配图（`q4/第四问.md`、`q5/第五问.md`），没有单独脚本。
+`问题 4、5` 只保留了文字结论与配图。
 
 `数据爬取/` 下是数据抓取脚本，需要访问公开数据源；抓取结果已放在 `dataset/` 与各 `out_*` 目录，可直接用于上面的建模脚本。完整论证见 `论文/` 下的论文与支撑材料。
